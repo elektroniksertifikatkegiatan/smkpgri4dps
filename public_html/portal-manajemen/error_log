@@ -1,0 +1,33 @@
+[16-Mar-2026 18:38:56 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smkx7733_smkpgri4dps.admin' doesn't exist in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php:71
+Stack trace:
+#0 /home/smkx7733/smkpgri4_dps/modules_admin/profil.php(71): PDO->prepare('SELECT username...')
+#1 /home/smkx7733/public_html/portal-manajemen/index.php(183): include('/home/smkx7733/...')
+#2 {main}
+  thrown in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php on line 71
+[16-Mar-2026 18:39:02 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smkx7733_smkpgri4dps.admin' doesn't exist in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php:71
+Stack trace:
+#0 /home/smkx7733/smkpgri4_dps/modules_admin/profil.php(71): PDO->prepare('SELECT username...')
+#1 /home/smkx7733/public_html/portal-manajemen/index.php(183): include('/home/smkx7733/...')
+#2 {main}
+  thrown in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php on line 71
+[16-Mar-2026 18:39:13 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smkx7733_smkpgri4dps.admin' doesn't exist in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php:71
+Stack trace:
+#0 /home/smkx7733/smkpgri4_dps/modules_admin/profil.php(71): PDO->prepare('SELECT username...')
+#1 /home/smkx7733/public_html/portal-manajemen/index.php(183): include('/home/smkx7733/...')
+#2 {main}
+  thrown in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php on line 71
+[16-Mar-2026 18:40:30 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smkx7733_smkpgri4dps.admin' doesn't exist in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php:71
+Stack trace:
+#0 /home/smkx7733/smkpgri4_dps/modules_admin/profil.php(71): PDO->prepare('SELECT username...')
+#1 /home/smkx7733/public_html/portal-manajemen/index.php(183): include('/home/smkx7733/...')
+#2 {main}
+  thrown in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php on line 71
+[16-Mar-2026 18:40:34 Asia/Makassar] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'smkx7733_smkpgri4dps.admin' doesn't exist in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php:71
+Stack trace:
+#0 /home/smkx7733/smkpgri4_dps/modules_admin/profil.php(71): PDO->prepare('SELECT username...')
+#1 /home/smkx7733/public_html/portal-manajemen/index.php(183): include('/home/smkx7733/...')
+#2 {main}
+  thrown in /home/smkx7733/smkpgri4_dps/modules_admin/profil.php on line 71
+[16-Mar-2026 20:35:53 Asia/Makassar] PHP Warning:  Invalid argument supplied for foreach() in /home/smkx7733/smkpgri4_dps/modules_admin/galeri.php on line 152
+[16-Mar-2026 21:57:54 Asia/Makassar] PHP Warning:  Invalid argument supplied for foreach() in /home/smkx7733/smkpgri4_dps/modules_admin/galeri.php on line 152
+[16-Mar-2026 21:58:33 Asia/Makassar] PHP Warning:  Invalid argument supplied for foreach() in /home/smkx7733/smkpgri4_dps/modules_admin/galeri.php on line 152
